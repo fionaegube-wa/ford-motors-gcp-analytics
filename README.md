@@ -1,4 +1,4 @@
-# SAP to BigQuery Data Quality Monitoring — Ford Motor Company
+# SAP to BigQuery Data Quality Monitoring 
 Overview
 
 This project provides a daily data quality monitoring framework for reconciling SAP source record counts with BigQuery raw/staging loads.
